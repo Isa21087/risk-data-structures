@@ -81,8 +81,8 @@ main.cpp        Application entry point
 ### Clone the repository
 
 ```bash
-git clone https://github.com/Isa21087/proyecto-risk-estructuras-datos.git
-cd proyecto-risk-estructuras-datos
+git clone https://github.com/Isa21087/risk-data-structures.git
+cd risk-data-structures
 ```
 
 ### Compile
